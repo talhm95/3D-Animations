@@ -1,0 +1,9 @@
+{
+  "name": "crutch",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test mech.test.mjs",
+    "build": "node build.mjs"
+  }
+}
