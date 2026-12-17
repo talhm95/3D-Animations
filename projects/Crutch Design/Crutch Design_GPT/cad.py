@@ -28,7 +28,7 @@ def add(name,part,color,group='head'):
     if H==845 and not front:
         pos=[];idx=[]
         for solid in part.solids().vals():
-            v,t=solid.tessellate(.09,.16)
+            v,t=solid.tessellate(.14,.42 if name.startswith("Rib") else .30)
             base=len(pos)//3
             pos.extend(round(c,4) for point in v for c in point.toTuple())
             idx.extend(i+base for tri in t for i in tri)
