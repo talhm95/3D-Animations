@@ -31,4 +31,3 @@ if ! node tests/browser.mjs; then
   "$pw" install-deps chromium
   node tests/browser.mjs
 fi
-node "$kit/sims/build.mjs" v8-live v8-film

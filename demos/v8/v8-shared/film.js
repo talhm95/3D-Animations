@@ -2,7 +2,7 @@
 // (console.js). The crank runs at engine speed × playback (1/20: 700 rpm turns 210° a second on screen). An operator
 // isolates cylinder 1, switches the tracking to cylinder 6 from the firing order, looks down the valley, opens the
 // throttle to 2,400 rpm, then walks the side, front and hero views. A pure function of t.
-import {runSim} from '../kit/runtime.js';
+import {runSim} from 'teardown-kit/runtime.js';
 import {CAMS, createConsole, RPM_MAX} from './console.js';
 import {bankXY, CYL, E, ORDER, psi} from './kin.js';
 import {createV8Stage} from './stage.js';

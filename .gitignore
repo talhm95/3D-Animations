@@ -3,3 +3,4 @@ teardown-out/
 __pycache__/
 *.pyc
 .cache/
+/demos/v8/output/

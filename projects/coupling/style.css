@@ -1,7 +1,0 @@
-section{position:absolute;right:3vw;top:5vh;width:min(270px,42vw);padding:1.2em;background:white;color:#17354e;border-radius:12px;font:clamp(13px,1.2vw,20px) Arial,sans-serif}
-h1{font-size:1.45em;margin:.2em 0 1em}
-label{display:block;margin:1em 0}
-input[type=range],button{display:block;width:100%;margin-top:.5em;accent-color:#24547a}
-output{float:left}
-button{background:#24547a;color:white;border:none;border-radius:6px;padding:.6em;font:inherit;cursor:pointer}
-@media(max-width:800px){section{top:auto;bottom:2vh;width:94vw}label{margin:.4em 0}h1{font-size:1.45em;margin:0}}

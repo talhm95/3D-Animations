@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 import subprocess
 
-video = Path("teardown-out/studio.mp4")
+video = Path("demos/v8/output/studio.mp4")
 stream = json.loads(subprocess.check_output([
     "ffprobe", "-v", "error", "-select_streams", "v:0", "-show_streams",
     "-of", "json", video

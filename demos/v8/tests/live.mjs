@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {pathToFileURL} from 'node:url';
-import {playwright, CHROMIUM, CHROMIUM_ARGS, DIST, OUT} from '../.agents/skills/teardown/paths.mjs';
+import {playwright, CHROMIUM, CHROMIUM_ARGS, DIST, OUT} from '../../../.agents/skills/teardown/paths.mjs';
 
 const browser = await playwright().chromium.launch({executablePath: CHROMIUM, args: CHROMIUM_ARGS});
 try {

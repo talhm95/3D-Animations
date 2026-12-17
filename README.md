@@ -8,9 +8,9 @@ From the checkout root, run this once or use it as the Codex Cloud **Setup Scrip
 bash scripts/setup.sh
 ```
 
-The script installs the locked packages and Playwright Chromium headless shell, checks WebGL2 and FFmpeg, and builds the two V8 pages. Internet access is required during initial setup. Use a Debian/Ubuntu Cloud image with Node 20+ and npm. Missing system packages or browser libraries may require root or sudo. The tested Cloud image already had Node 24, Python 3 and FFmpeg.
+The script installs the locked packages and Playwright Chromium headless shell and checks WebGL2 and FFmpeg. Internet access is required during initial setup. Use a Debian/Ubuntu Cloud image with Node 20+ and npm. Missing system packages or browser libraries may require root or sudo. The tested Cloud image already had Node 24, Python 3 and FFmpeg.
 
-Open `teardown-out/dist/v8-live.html` locally in a WebGL2 browser. Drag to orbit, scroll to zoom, choose SECTION or ISOLATE, and press Space to pause. On slow hardware append `?lowCost` to the file URL.
+For the optional V8 demo, run `bash demos/v8/build.sh`. Open `demos/v8/output/dist/v8-live.html` locally in a WebGL2 browser. Drag to orbit, scroll to zoom, choose SECTION or ISOLATE, and press Space to pause. On slow hardware append `?lowCost` to the file URL.
 
 Ask Codex in English or Hebrew, for example
 
